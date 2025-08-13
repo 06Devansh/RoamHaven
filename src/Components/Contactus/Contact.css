@@ -1,0 +1,74 @@
+#contact{
+    width: 100%;
+    height: 130vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: white;
+    padding-top: 60px;
+}
+#contact form{
+    width: 70%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: 10px;
+}
+#contacttitle{
+    font-size: 40px;
+    font-weight: 400;
+    color: #000;
+    margin-bottom: 20px;
+
+}
+#contact .list{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: 5px;
+}
+#contact .list label{
+    font-size: 20px;
+    font-weight: 400;
+    color: #000;
+}
+#contact .list input{
+    width: 90%;
+    height: 40px;
+    border: 1px solid #000;
+    border-radius: 5px;
+    padding-left: 10px;
+    font-size: 16px;
+    box-sizing: border-box;
+    outline: none;
+} 
+#contact .list textarea{
+    width: 90%;
+    height: 40px;
+    border: 1px solid #000;
+    border-radius: 5px;
+    padding-left: 10px;
+    font-size: 16px;
+    box-sizing: border-box;
+    outline: none;
+} 
+#contactbtn{
+      padding: 10px 40px 10px 40px;
+    height: 35px;
+    background-color: rgb(247,8,8);
+    border-radius: 30px;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    margin-top: 30px;
+    justify-content: center;
+    gap: 5px;
+    border: none;
+}

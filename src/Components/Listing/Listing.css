@@ -1,0 +1,81 @@
+#Listing{
+    width: 100%;
+    height: 190vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: white;
+    padding-top: 175px;
+}
+#Listing form{
+    width: 70%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: 10px;
+}
+#listingtitle{
+    font-size: 40px;
+    font-weight: 400;
+    color: #000;
+    margin-bottom: 20px;
+
+}
+#Listing .list{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: 5px;
+}
+#Listing .list label{
+    font-size: 20px;
+    font-weight: 400;
+    color: #000;
+}
+#Listing .list input{
+    width: 90%;
+    height: 40px;
+    border: 1px solid #000;
+    border-radius: 5px;
+    padding-left: 10px;
+    font-size: 16px;
+    box-sizing: border-box;
+    outline: none;
+    padding-top: 6px;
+} 
+#Listing .list textarea{
+    width: 90%;
+    height: 40px;
+    border: 1px solid #000;
+    border-radius: 5px;
+    padding-left: 10px;
+    font-size: 16px;
+    box-sizing: border-box;
+    outline: none;
+    padding-top: 8px;
+} 
+#listbtn{
+      padding: 10px 40px 10px 40px;
+    height: 35px;
+    background-color: rgb(247,8,8);
+    border-radius: 30px;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    margin-top: 30px;
+    justify-content: center;
+    gap: 5px;
+    border: none;
+}
+#listbtn svg{
+    width: 20px;
+    height: 20px;
+    color: white;
+}
